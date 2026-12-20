@@ -51,7 +51,7 @@ export const site = {
       { label: "Institute", value: "Sikkim Manipal Institute of Technology" },
       { label: "Expected graduation", value: "May 2028" },
     ],
-    photo: "", // optional file name; "" shows a placeholder
+    photo: "about-photo.jpeg", // optional file name; "" shows a placeholder
   },
   // level: "Learning" | "Working" | "Familiar" — adjust honestly.
   skills: [
