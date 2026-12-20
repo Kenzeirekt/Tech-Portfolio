@@ -84,7 +84,7 @@ export const site = {
         "Current features: interactive drawing canvas, brush tools, colouring, layer management, colour controls, desktop build",
       ],
       results: ["[Placeholder] Add measurable outcomes only if you have them (e.g. what works, performance, user feedback)."],
-      gallery: ["", "", ""],
+      gallery: [],
     },
     {
       slug: "brain-mri",
@@ -113,7 +113,7 @@ export const site = {
         "Team result — segmentation Dice 0.924, IoU 0.860",
         "These are team project results, not solely individual results.",
       ],
-      gallery: ["", ""],
+      gallery: [],
     },
     {
       slug: "valorant-warehouse",
@@ -133,7 +133,7 @@ export const site = {
       ],
       contributions: ["[Placeholder] Describe what you have built so far."],
       results: ["[Placeholder] No results yet — add only real outcomes."],
-      gallery: ["", ""],
+      gallery: [],
     },
     // ---- EMPTY SLOTS: fill these in when your next two projects are ready (set slot: false) ----
     {
@@ -146,7 +146,7 @@ export const site = {
         { heading: "Approach", body: "Started with a simple Intake (submit all info) -> Reconcilation (verify and reconcile with invoice) pipeline, which i further improved and added features upon according to the requirement of the owner." },
         { heading: "Technical implementation", body: "Started with basic JSON storage for testing, then deployed in Supabase and using PostgreSQL for scalable key pair database, and Vercel for the frontend. Built as a mono repository containing the webapp + capacitor for the mobile apk for release." },
       ],
-      contributions: ["Independently designed and developed"], results: ["Currently working app named Stockwise"], gallery: ["", ""],
+      contributions: ["Independently designed and developed"], results: ["Currently working app named Stockwise"], gallery: [],
     },
     {
       slug: "check-in-page", slot: true,
@@ -158,24 +158,24 @@ export const site = {
         { heading: "Approach", body: "Created a simple check-in booking page based on room number and accomodation, with entry boxes according to the manager's requirements - then further improved functionality and logging data, viewing, and data exporting and storage, access, and security." },
         { heading: "Technical implementation", body: "Implemented using Typescript and CSS for frontend, ui, and backend, and PostgreSQL for database through Supabase." },
       ],
-      contributions: ["Independently designed and developed"], results: ["Working webapp page"], gallery: ["", ""],
+      contributions: ["Independently designed and developed"], results: ["Working webapp page"], gallery: [],
     },
   ] as Project[],
   research: {
-    intro: "[Placeholder] One or two sentences on your academic and research interests.",
+    intro: "",
     items: [
-      { title: "AI-Based Brain Tumour Classification and Segmentation", tag: "Academic team project", text: "[Placeholder] One-line summary of the academic work.", project: "brain-mri" },
-      { title: "AI-assisted colourisation of black-and-white cartoons", tag: "Planned research", text: "[Placeholder] Optional: describe the idea. No publication or formal research appointment is claimed.", project: "" },
+      { title: "AI-Based Brain Tumour Classification and Segmentation", tag: "Academic team project", text: "Research paper in review for publication", project: "brain-mri" },
+      { title: "AI-assisted colourisation of black-and-white cartoons", tag: "Planned research", text: "", project: "" },
     ],
   },
   experience: [
-    { type: "Independent", title: "Asterix Studio development", text: "[Placeholder] What you learned and built while developing it independently." },
-    { type: "Academic", title: "Mentorship and research collaboration", text: "[Placeholder] Describe the discussions or collaboration with your academic mentor." },
-    { type: "Team", title: "Brain MRI team project", text: "[Placeholder] Your role and contributions within the team." },
-    { type: "Planned", title: "Colourisation research / data engineering project", text: "[Placeholder] What you intend to explore next." },
+    { type: "Independent", title: "Asterix Studio development", text: "Currently building it as i learn the architecture of a digital art software." },
+    { type: "Academic", title: "Mentorship and research collaboration", text: "Independent development of a search engine as well as formulating development for Asterix Studio." },
+    { type: "Team", title: "Brain MRI team project", text: "implementation and design of architecture and modeling." },
+    { type: "Planned", title: "Valorant Esports Metadata Engineering", text: "project planned to be done" },
   ],
-  exploring: ["Data engineering", "Database architecture", "ETL pipelines", "Distributed data systems", "Machine learning engineering", "Software architecture"],
+  exploring: ["Data engineering", "Database architecture", "Database Systems", "Distributed data systems", "Machine Learning and Deep Learning", "Software architecture", "UI/UX", "full-stack development"],
   contact: {
-    intro: "[Placeholder] A short, friendly note about what you'd like people to reach out about.",
+    intro: "Please feel free to contact me for any queries, or collaboration for projects! Also, do check out my creative portfolio for my artwork and designs!",
   },
 };
