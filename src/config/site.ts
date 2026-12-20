@@ -40,9 +40,9 @@ export const site = {
   },
   about: {
     paragraphs: [
-      "[Placeholder] Write 2–3 honest sentences about how you got into computer science and what drives you.",
-      "[Placeholder] Mention your interests: software engineering, machine learning, computer vision, data engineering, and building useful applications.",
-      "[Placeholder] Optional: one sentence on your creative background in illustration and design, and how it shapes the tools you build.",
+      "Growing up with computers, I have always had a fascination for technical things. Primarily, I learnt all I could about the windows OS by the time i was 8 years old, like watching youtube, working around in internet explorer, accessing settings, and tweaking stuff most kids at my age didnt know to do.",
+      "Further on, my interests grew for coding, understanding, learning, and now -- in creating scalable systems that can be put to use for multiple cases. Blending my own experience and faced problems in lifestyle and tech, and also listening to other peoples' problems, i come up with ideas to solve and mitigate those issues, while also delivering ample functionality and quality of life.",
+      "My fascination for tech is further amplified by my love for art, which helps me to understand and sketch out the problems I face, and draw ideas from more fields of work.",
     ],
     facts: [
       { label: "Degree", value: "B.Tech. Computer Science and Engineering" },
@@ -50,15 +50,14 @@ export const site = {
       { label: "Minor", value: "Computer Vision" },
       { label: "Institute", value: "Sikkim Manipal Institute of Technology" },
       { label: "Expected graduation", value: "May 2028" },
-      { label: "CGPA", value: "7.8 / 10" },
     ],
     photo: "", // optional file name; "" shows a placeholder
   },
   // level: "Learning" | "Working" | "Familiar" — adjust honestly.
   skills: [
     { group: "Programming", items: [["Python", "Working"], ["SQL", "Working"], ["C", "Familiar"], ["C++", "Familiar"]] },
-    { group: "Machine Learning / Computer Vision", items: [["PyTorch", "Working"], ["Vision Transformers", "Working"], ["Attention U-Net", "Familiar"], ["Image processing", "Working"], ["Computer vision", "Working"]] },
-    { group: "Software Development", items: [["React", "Working"], ["TypeScript", "Working"], ["Tauri", "Learning"], ["Rust", "Learning"], ["Zustand", "Working"], ["Vite", "Working"]] },
+    { group: "Machine Learning / Computer Vision", items: [["PyTorch", "Working"], ["Vision Transformers", "Working"], ["Attention U-Net", "Familiar"], ["Image processing", "Familiar"], ["Computer vision", "Familiar"]] },
+    { group: "Software Development", items: [["React", "Working"], ["TypeScript", "Working"], ["Tauri", "Learning"], ["Rust", "Learning"], ["Vite", "Working"]] },
     { group: "Databases", items: [["SQLite", "Working"], ["MySQL", "Working"], ["PostgreSQL", "Learning"]] },
     { group: "Tools", items: [["Git", "Working"], ["GitHub", "Working"], ["Docker", "Learning"], ["Linux / CLI", "Working"], ["VS Code", "Working"]] },
   ] as { group: string; items: [string, string][] }[],
@@ -94,8 +93,8 @@ export const site = {
       status: "Academic team project",
       summary:
         "A brain MRI analysis prototype combining a four-class tumour classification pipeline (Vision Transformer) with a separate segmentation pipeline (Attention U-Net). A decision-support research prototype, not a clinically validated diagnostic product.",
-      stack: ["PyTorch", "Vision Transformer", "Attention U-Net", "FastAPI", "React", "CLAHE"],
-      thumbnail: "",
+      stack: ["Python", "PyTorch", "FastAPI", "React"],
+      thumbnail: "mri-project-thumbnail.jpg",
       links: [{ label: "Repository / report", target: "" }],
       sections: [
         { heading: "Problem", body: "[Placeholder] Describe the problem the team set out to address." },
@@ -124,7 +123,7 @@ export const site = {
       summary:
         "A planned data engineering project using esports match and player statistics to practise ingestion, cleaning, validation, relational modelling, ETL and SQL analytics. Not yet complete.",
       stack: ["Python", "PostgreSQL", "SQL", "Docker", "Git", "pytest"],
-      thumbnail: "",
+      thumbnail: "valorant-data-thumbnail.jpg",
       links: [{ label: "GitHub repository", target: "" }],
       sections: [
         { heading: "Concept", body: "Demonstrate data ingestion, data cleaning, data validation, relational database design, ETL pipelines, SQL analytics, data modelling, testing and reproducible execution." },
@@ -138,28 +137,28 @@ export const site = {
     },
     // ---- EMPTY SLOTS: fill these in when your next two projects are ready (set slot: false) ----
     {
-      slug: "project-4", slot: true,
-      title: "[Placeholder] Project 4 title", category: "[Placeholder] Category", status: "[Placeholder] Status",
-      summary: "[Placeholder] Two-sentence summary of the project.",
-      stack: ["[Tech 1]", "[Tech 2]"], thumbnail: "", links: [{ label: "[Placeholder] Link label", target: "" }],
+      slug: "stockwise-framework", slot: true,
+      title: "Stockwise Framework - for Digante Resorts Mandarmoni", category: "Database and Data Engineering", status: "Completed",
+      summary: "A scalable opensource framework for an Inventory Management system built for Digante Resorts Mandarmoni, for efficient logging, intake, and reconcilation of inventory stock and items.",
+      stack: ["JavaScript", "CSS", "PostgreSQL"], thumbnail: "stockwise-thumbnail.jpg", links: [{ label: "[Placeholder] Link label", target: "" }],
       sections: [
-        { heading: "Problem", body: "[Placeholder] What problem does it solve?" },
-        { heading: "Approach", body: "[Placeholder] How did you approach it?" },
-        { heading: "Technical implementation", body: "[Placeholder] What did you build and how?" },
+        { heading: "Problem", body: "Managing inventory stock in a Resort, mainly due to grocery or supplies intake being erratic and not everything is verifiable by the managers thus leaving inconsistencies in the handwritten logs." },
+        { heading: "Approach", body: "Started with a simple Intake (submit all info) -> Reconcilation (verify and reconcile with invoice) pipeline, which i further improved and added features upon according to the requirement of the owner." },
+        { heading: "Technical implementation", body: "Started with basic JSON storage for testing, then deployed in Supabase and using PostgreSQL for scalable key pair database, and Vercel for the frontend. Built as a mono repository containing the webapp + capacitor for the mobile apk for release." },
       ],
-      contributions: ["[Placeholder] Your contribution"], results: ["[Placeholder] Results, if any"], gallery: ["", ""],
+      contributions: ["Independently designed and developed"], results: ["Currently working app named Stockwise"], gallery: ["", ""],
     },
     {
-      slug: "project-5", slot: true,
-      title: "[Placeholder] Project 5 title", category: "[Placeholder] Category", status: "[Placeholder] Status",
-      summary: "[Placeholder] Two-sentence summary of the project.",
-      stack: ["[Tech 1]", "[Tech 2]"], thumbnail: "", links: [{ label: "[Placeholder] Link label", target: "" }],
+      slug: "check-in-page", slot: true,
+      title: "Digante Resorts Check-in page", category: "Data engineering and logging", status: "Completed",
+      summary: "A lightweight check-in page for Digante Resorts Mandarmoni, that logs user details with identity and address proof, and can be viewed and exported as a spreadsheet for modification by admins.",
+      stack: ["TypeScript", "CSS", "PostgreSQL"], thumbnail: "check-in-thumbnail.jpg", links: [{ label: "[Placeholder] Link label", target: "" }],
       sections: [
-        { heading: "Problem", body: "[Placeholder] What problem does it solve?" },
-        { heading: "Approach", body: "[Placeholder] How did you approach it?" },
-        { heading: "Technical implementation", body: "[Placeholder] What did you build and how?" },
+        { heading: "Problem", body: "Alot of check-ins and check-outs or confirmed bookings were not being logged and were unverifiable by the managers." },
+        { heading: "Approach", body: "Created a simple check-in booking page based on room number and accomodation, with entry boxes according to the manager's requirements - then further improved functionality and logging data, viewing, and data exporting and storage, access, and security." },
+        { heading: "Technical implementation", body: "Implemented using Typescript and CSS for frontend, ui, and backend, and PostgreSQL for database through Supabase." },
       ],
-      contributions: ["[Placeholder] Your contribution"], results: ["[Placeholder] Results, if any"], gallery: ["", ""],
+      contributions: ["Independently designed and developed"], results: ["Working webapp page"], gallery: ["", ""],
     },
   ] as Project[],
   research: {
