@@ -71,7 +71,7 @@ export const site = {
       summary:
         "An independently developed desktop digital art workstation inspired by Krita and Clip Studio Paint, built for comics and manga workflows. AI-assisted colourisation is planned, not yet implemented.",
       stack: ["React", "TypeScript", "Tauri", "Rust", "Konva", "Zustand", "Vite"],
-      thumbnail: "",
+      thumbnail: "asterix-studio-thumbnail.jpg",
       links: [{ label: "GitHub repository", target: "https://github.com/Kenzeirekt/Asterix-studio-prototype-0" }],
       note: "The public repository is an older snapshot and may not reflect the newest working build.",
       sections: [
