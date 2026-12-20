@@ -94,7 +94,7 @@ export const site = {
       summary:
         "A brain MRI analysis prototype combining a four-class tumour classification pipeline (Vision Transformer) with a separate segmentation pipeline (Attention U-Net). A decision-support research prototype, not a clinically validated diagnostic product.",
       stack: ["Python", "PyTorch", "FastAPI", "React"],
-      thumbnail: "mri-project-thumbnail.jpg",
+      thumbnail: "mri-project-thumbnail.png",
       links: [{ label: "Repository / report", target: "" }],
       sections: [
         { heading: "Problem", body: "[Placeholder] Describe the problem the team set out to address." },
