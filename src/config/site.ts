@@ -27,16 +27,16 @@ export const site = {
   status: { show: true, text: "Currently building and learning." },
   hero: {
     eyebrow: "Technical portfolio",
-    headline: "Building systems, exploring intelligence, and turning ideas into working software.",
-    sub: "Computer Science student focused on AI/ML, software engineering, and data systems. I enjoy taking ideas from experimentation to implementation.",
+    headline: "From pixels to pipelines, I build things that work.",
+    sub: "Building new systems as you scroll this page.",
   },
   links: {
     github: "https://github.com/Kenzeirekt",
-    linkedin: "", // [CONFIG] LinkedIn URL
-    email: "", // [CONFIG] e.g. "mailto:you@example.com"
-    creative: "", // [CONFIG] separate art portfolio URL
-    instagram: "", // [CONFIG] only if it links to your art portfolio
-    resume: "", // [CONFIG] e.g. "resume.pdf" placed in public/assets
+    linkedin: "https://www.linkedin.com/in/eemon-mukherjee/", // [CONFIG] LinkedIn URL
+    email: "eemonmukherjee5@gmail.com", // [CONFIG] e.g. "mailto:you@example.com"
+    creative: "https://kenzeirekt.vercel.app", // [CONFIG] separate art portfolio URL
+    instagram: "https://www.instagram.com/kenzeirekt/", // [CONFIG] only if it links to your art portfolio
+    resume: "resume.pdf", // [CONFIG] e.g. "resume.pdf" placed in public/assets
   },
   about: {
     paragraphs: [
