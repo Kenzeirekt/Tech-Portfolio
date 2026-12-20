@@ -74,9 +74,9 @@ export const site = {
       links: [{ label: "GitHub repository", target: "https://github.com/Kenzeirekt/Asterix-studio-prototype-0" }],
       note: "The public repository is an older snapshot and may not reflect the newest working build.",
       sections: [
-        { heading: "Problem", body: "[Placeholder] What gap or idea did this start from? (It began with a conversation with an academic mentor about comics and manga.)" },
-        { heading: "Approach", body: "[Placeholder] How did you decide what to build first and how to structure the application?" },
-        { heading: "Technical implementation", body: "[Placeholder] Canvas rendering with Konva, state management with Zustand, Tauri/Rust desktop shell, etc. Describe what you actually built." },
+        { heading: "Problem", body: "Manual coloring of old comic pages and manga take time and labour, and require alot of dedication." },
+        { heading: "Approach", body: "I decided to make a workstation similar to photoshop or clip studio paint, but with additional AI tools to assist specifically in manga coloring, to make the process much faster and less time consuming." },
+        { heading: "Technical implementation", body: "Implemented using Konva, TypeScript, and currently in prototype phase." },
         { heading: "Planned direction", body: "Longer-term plan: integrate AI-assisted comic and manga colourisation, potentially supporting multiple models and configurable parameters. No AI models are implemented yet." },
       ],
       contributions: [
@@ -97,7 +97,7 @@ export const site = {
       thumbnail: "mri-project-thumbnail.png",
       links: [{ label: "Repository / report", target: "" }],
       sections: [
-        { heading: "Problem", body: "[Placeholder] Describe the problem the team set out to address." },
+        { heading: "Problem", body: "A scalable system with a user interface and customizability and AI assisted segmentation and classification of live MRI scans to help in medical imaging work" },
         { heading: "Classification pipeline", body: "Vision Transformer (ViT) on the Kaggle Brain MRI dataset: 7,023 images across four classes — glioma, meningioma, pituitary tumour, and no tumour." },
         { heading: "Segmentation pipeline", body: "Attention U-Net on BraTS 2020: 369 patient volumes." },
         { heading: "System implementation", body: "Image preprocessing, brain-region cropping and CLAHE; model training and evaluation; saved weights with a reusable inference service; FastAPI backend and React dashboard." },
