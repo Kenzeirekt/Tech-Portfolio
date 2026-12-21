@@ -23,7 +23,7 @@ export type Project = {
 };
 
 export const site = {
-  handle: "Kenzeirekt",
+  handle: "Eemon Mukherjee",
   status: { show: true, text: "Currently building and learning." },
   hero: {
     eyebrow: "Technical portfolio",
